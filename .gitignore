@@ -1,0 +1,32 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# optional heavy/intermediate outputs
+output/ccat_tol_*/
+output/*/null_global_shuffle_metrics.csv
+output/*/null_ring_shuffle_metrics.csv
+
+# Source images: include only if license permits redistribution
+data/crop.jpg
+
+# Earlier/intermediate digitizations
+data/circles_drag.csv
+data/circles_oneclick.csv
+
+# Exploratory analysis outputs
+output/angular_symmetry/
+output/candidate_5x12_60/
+output/ccat_small_output/
+output/ccat_small_output_60/
+output/crop_drag_geometry/
+output/crop_oneclick_geometry/
+output/null_shuffle_5x12_60/
+output/outer_boundary_60/
+output/radial_order/
+output/ring_sector_matrix/
+output/sequence_probe/
+output/stability_probe/
+output/stability_probe_60/
