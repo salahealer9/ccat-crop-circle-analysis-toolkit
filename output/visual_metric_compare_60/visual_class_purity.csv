@@ -1,0 +1,10 @@
+visual_class,count,dominant_metric_class,dominant_count,purity
+brown,7,A,7,1.0
+black,5,A,5,1.0
+purple,5,B,5,1.0
+blue,4,E,4,1.0
+white,4,B,4,1.0
+pink,3,A,3,1.0
+red,3,E,3,1.0
+yellow,23,D,20,0.8695652173913043
+green,6,C,5,0.8333333333333334

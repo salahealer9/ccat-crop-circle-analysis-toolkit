@@ -30,3 +30,4 @@ output/ring_sector_matrix/
 output/sequence_probe/
 output/stability_probe/
 output/stability_probe_60/
+data/visual_classes_template.csv
