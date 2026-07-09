@@ -1,0 +1,4 @@
+metric,real,null_mean,null_std,z,p_empirical_high
+interior_C12_spoke_aligned,21,21.505,3.2721622368963397,-0.1543322009848874,0.6193380661933806
+interior_C12_gap_aligned,22,21.495,3.2721622368963397,0.1543322009848874,0.5003499650034996
+interior_C12_spoke_or_gap_aligned,43,43.0,0.0,0.0,1.0
