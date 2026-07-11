@@ -1,0 +1,2 @@
+n_edges,same_symbol_edges,same_symbol_rate,mean_abs_class_diff,same_ring_rate,pair_AA,pair_AB,pair_AC,pair_AD,pair_AE,pair_BB,pair_BC,pair_BD,pair_BE,pair_CC,pair_CD,pair_CE,pair_DD,pair_DE,pair_EE
+66,7,0.10606060606060606,2.1363636363636362,0.2878787878787879,4,8,3,10,12,1,2,8,5,0,5,5,2,1,0

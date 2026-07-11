@@ -1,0 +1,2 @@
+nodes,edges,mean_degree,median_degree,max_degree,isolated_nodes,components,largest_component,edge_density
+60,66,2.2,2.0,5,7,10,47,0.03728813559322034
