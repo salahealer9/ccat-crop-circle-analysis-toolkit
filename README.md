@@ -56,3 +56,29 @@ python analyze_crop_geometry.py crop_oneclick_geometry/circles_oneclick.csv --ou
 This repository does not claim copyright over source crop-circle photographs unless explicitly stated. The primary reproducible dataset is the digitized geometric reconstruction, stored as circle-centre and radius CSV files.
 
 Original photographs should be cited separately and included only when their license permits redistribution.
+
+## v1.0.0 — Stable geometric construction-grammar release
+
+CCAT v1.0.0 recovers a plausible geometric construction grammar for the Zeals Knoll 2026 formation.
+
+The strongest supported model combines:
+
+- a near-regular 17-circle outer boundary;
+- five metric radius classes A–E;
+- radial organisation of radius classes;
+- A–E adjacency enrichment;
+- same-symbol contact suppression;
+- repeated A/B/E local motifs;
+- approximate coordinate scaffold generation;
+- diagnostic predictive support for E-class anchors.
+
+This is a geometric deciphering result, not a symbolic decoding claim.
+
+Key documents:
+
+- `docs/V1_0_0_FINAL_SYNTHESIS.md`
+- `docs/CLAIM_BOUNDARY.md`
+- `docs/PUBLIC_SUMMARY.md`
+- `docs/REPRODUCIBILITY_CHECKLIST.md`
+- `docs/RESULT_INDEX.md`
+- `docs/FIGURE_GUIDE.md`

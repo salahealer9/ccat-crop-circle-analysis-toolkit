@@ -119,3 +119,32 @@ Result 005 — Radius-class contact / adjacency grammar
 ```
 
 The next question is whether circles are connected by non-random neighbourhood rules between radius classes A–E.
+
+## v1.0.0 — Stable geometric construction-grammar release
+
+### Added
+
+- Final synthesis document: `docs/V1_0_0_FINAL_SYNTHESIS.md`
+- Claim boundary: `docs/CLAIM_BOUNDARY.md`
+- Reproducibility checklist: `docs/REPRODUCIBILITY_CHECKLIST.md`
+- Public summary: `docs/PUBLIC_SUMMARY.md`
+
+### Summary
+
+CCAT v1.0.0 stabilizes the Zeals Knoll analysis as a geometric construction-grammar release.
+
+The project supports a recoverable geometric grammar involving:
+
+- near-regular 17-circle outer boundary;
+- five measured radius classes A–E;
+- radial organisation;
+- A–E adjacency enrichment;
+- A/B/E motif enrichment;
+- fixed-scaffold and coordinate-generator prototypes;
+- diagnostic predictive validation.
+
+### Claim boundary
+
+This release supports geometric construction-grammar recovery.
+
+It does not claim symbolic decoding, authorship, physical construction method, or confirmed astronomical correspondence.
