@@ -1,0 +1,2 @@
+edge_AE,same_symbol_edges,same_symbol_rate,sum_abs_class_diff,mean_abs_class_diff,motif_A-E-B,motif_B-A-E,motif_A-E-A,motif_C-E-C,motif_D-C-E,total_centered_motifs
+12,7,0.10606060606060606,141,2.1363636363636362,10,10,8,3,5,129
