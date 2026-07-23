@@ -1,0 +1,2 @@
+n_edges,edge_AE,same_symbol_edges,same_symbol_rate,mean_abs_class_diff,sum_abs_class_diff,motif_A-E-B,motif_B-A-E,motif_A-E-A,motif_C-E-C,motif_D-C-E,total_centered_motifs,coord_rms_to_observed,boundary_gap_std_deg
+65,10,8,0.12307692307692308,2.0,130,10,6,6,3,4,138,0.0,2.669240511799812
