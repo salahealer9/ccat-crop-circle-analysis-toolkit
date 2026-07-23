@@ -1,0 +1,2 @@
+n_edges,same_symbol_edges,same_symbol_rate,mean_abs_class_diff,total_centered_motifs,edge_AE,edge_CE,edge_AB,edge_BE,motif_A-E-A,motif_A-E-B,motif_A-E-C,motif_B-E-B,motif_B-E-C,motif_C-E-C,motif_A-A-E,motif_B-A-E,motif_A-B-A,motif_D-C-E,E_total_degree,E_total_A_neighbours,E_total_B_neighbours,E_total_C_neighbours,E_anchors_with_A,E_anchors_with_2plus_A,E_anchors_with_A_and_B,tolerance_px
+66,7,0.10606060606060606,2.1363636363636362,129,12,5,8,5,8,10,2,1,3,3,7,10,6,5,23,12,5,5,6,4,3,45.0
