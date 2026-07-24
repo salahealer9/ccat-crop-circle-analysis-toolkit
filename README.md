@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21527026.svg)](https://doi.org/10.5281/zenodo.21527026)
+
 # Crop Circle Geometry Toolkit
 
 ## 1. One-click reconstruction
@@ -82,3 +84,14 @@ Key documents:
 - `docs/REPRODUCIBILITY_CHECKLIST.md`
 - `docs/RESULT_INDEX.md`
 - `docs/FIGURE_GUIDE.md`
+
+
+## Citation
+
+If you use CCAT v1.0.0, please cite:
+
+> Salah-Eddin Gherbi. *CCAT v1.0.0: Geometric Construction Grammar of the Zeals Knoll Formation*. Zenodo, 2026. https://doi.org/10.5281/zenodo.21527026
+
+Version DOI: `10.5281/zenodo.21527026`  
+Concept DOI: `10.5281/zenodo.21527025`
+

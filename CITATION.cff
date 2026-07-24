@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use CCAT, please cite this software release."
+title: "CCAT v1.0.0: Geometric Construction Grammar of the Zeals Knoll Formation"
+authors:
+  - family-names: "Gherbi"
+    given-names: "Salah-Eddin"
+    orcid: "https://orcid.org/0009-0005-4017-1095"
+version: "v1.0.0"
+date-released: "2026-07-24"
+doi: "10.5281/zenodo.21527026"
+url: "https://github.com/salahealer9/ccat-crop-circle-analysis-toolkit"
+abstract: "CCAT is a reproducible crop-circle geometry toolkit. Version v1.0.0 applies CCAT to the Zeals Knoll 2026 formation and recovers a plausible geometric construction grammar involving a near-regular 17-circle boundary, five measured radius classes, radial organisation, A-E adjacency, and repeated A/B/E local motifs. This release supports geometric construction-grammar recovery, not symbolic decoding."
+keywords:
+  - crop circles
+  - computational geometry
+  - construction grammar
+  - reproducible research
+  - Zeals Knoll
+  - geometric analysis
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21527026"
+    description: "Version DOI for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.21527025"
+    description: "Concept DOI for all versions"
+license: "MIT"
